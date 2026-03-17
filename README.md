@@ -23,14 +23,12 @@ This project is created for learning/practice purposes.
 
 ## 📂 Folder Structure
 
+```
 project-folder/
-│
-├── index.html
-├── style.css
-└── bg.jpg   (your background image)
-
-
----
+│── index.html
+│── style.css
+│── bg.jpg   # Background image
+```
 
 ## ▶️ How To Run Locally
 
